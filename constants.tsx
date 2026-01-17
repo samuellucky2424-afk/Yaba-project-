@@ -34,42 +34,42 @@ export const SERVICES: ServiceItem[] = [
     title: 'Door-to-Door Lagos Delivery',
     description: 'Swift and efficient pickup and delivery services within Lagos metropolis. We navigate the traffic so you don\'t have to.',
     icon: <Truck className="w-8 h-8" />,
-    imageUrl: 'https://images.unsplash.com/photo-1590247813693-5541d1c609fd?auto=format&fit=crop&q=80&w=1200'
+    imageUrl: '/attached_assets/stock_images/logistics_truck_deli_110b9b56.jpg'
   },
   {
     id: 'interstate',
     title: 'Interstate Delivery (Nationwide)',
     description: 'Connecting cities across Nigeria. Our robust nationwide network handles long-haul deliveries with precision tracking and security.',
     icon: <Globe className="w-8 h-8" />,
-    imageUrl: 'https://images.unsplash.com/photo-1501700489910-fb31c3c13328?auto=format&fit=crop&q=80&w=1200'
+    imageUrl: '/attached_assets/stock_images/truck_on_highway_nig_e721ae89.jpg'
   },
   {
     id: 'airfreight',
     title: 'Airfreight Cargo Services',
     description: 'Speedy international and domestic air cargo solutions for time-sensitive shipments. We handle customs and logistics for you.',
     icon: <Plane className="w-8 h-8" />,
-    imageUrl: 'https://images.unsplash.com/photo-1570710891163-6d3b5c47248b?auto=format&fit=crop&q=80&w=1200'
+    imageUrl: '/attached_assets/stock_images/cargo_airplane_loadi_b30392f7.jpg'
   },
   {
     id: 'dhl-express',
     title: 'DHL Express Delivery',
     description: 'Official partner-led DHL services for global shipping. Reach any corner of the world with the industry leader in international logistics.',
     icon: <Package className="w-8 h-8" />,
-    imageUrl: 'https://images.unsplash.com/photo-1566576721346-d4a3b4eaad55?auto=format&fit=crop&q=80&w=1200'
+    imageUrl: '/attached_assets/stock_images/dhl_delivery_truck_i_25899999.jpg'
   },
   {
     id: 'foodstuffs',
     title: 'Foodstuffs Shipping',
     description: 'Specialized handling for perishable and non-perishable foodstuffs. We ensure your food items are packaged and transported under optimal conditions.',
     icon: <Box className="w-8 h-8" />,
-    imageUrl: 'https://images.unsplash.com/photo-1581092921461-7d6550835f35?auto=format&fit=crop&q=80&w=1200'
+    imageUrl: '/attached_assets/stock_images/african_foodstuffs_i_a3a90a21.jpg'
   },
   {
     id: 'warehousing',
     title: 'Warehousing Services',
     description: 'Secure, temperature-controlled, and organized storage solutions for your business inventory. Inventory management made simple.',
     icon: <Warehouse className="w-8 h-8" />,
-    imageUrl: 'https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&q=80&w=1200'
+    imageUrl: '/attached_assets/stock_images/modern_logistics_war_4d9865e6.jpg'
   }
 ];
 
